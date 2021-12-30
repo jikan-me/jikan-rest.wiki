@@ -67,7 +67,7 @@ You can use Apache to host the Jikan REST API (it's what I use personally too)
 Your very own Jikan REST API v4 is now good to go!
     - Tune into `localhost/v4` to access the API if you're using Apache
 
-## Development
+### For Development
 - For Development purposes, you can use PHP's own built-in webserver
    - Run the following in `/var/www/jikan-rest`: `php artisan serve` ([Read: Artisan Commands](https://github.com/jikan-me/jikan-rest/blob/v4/COMMANDS.MD))
 
