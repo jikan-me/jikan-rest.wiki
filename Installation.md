@@ -1,9 +1,9 @@
-ℹ _This installation guide is for Jikan REST API v4 only._
-
 # 🐳 Docker Installation
 If you don't want to install it manually, you can use the [docker image](https://github.com/jikan-me/jikan-docker)
 
 # Manual Installation
+
+ℹ _This installation guide is for Jikan REST API v4 only._
 
 - [PHP 8.0](https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/)
 - [Composer 2](https://getcomposer.org/download/)
