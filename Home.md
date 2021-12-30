@@ -11,5 +11,5 @@
 
 * [Installation](https://github.com/jikan-me/jikan-rest/wiki/Installation)
 * [Configuration](https://github.com/jikan-me/jikan-rest/wiki/Configuration)
-* [Artisan Commands](https://github.com/jikan-me/jikan-rest/blob/master/COMMANDS.MD)
-* [Troubleshooting](https://github.com/jikan-me/jikan-rest/blob/master/TROUBLESHOOTING.md)
+* [Artisan Commands](https://github.com/jikan-me/jikan-rest/blob/v4/COMMANDS.MD)
+* [Troubleshooting](https://github.com/jikan-me/jikan-rest/blob/v4/TROUBLESHOOTING.md)
