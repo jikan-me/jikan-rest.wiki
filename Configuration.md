@@ -167,3 +167,6 @@ REPORTING_DRIVER=sentry
 SENTRY_LARAVEL_DSN="https://examplePublicKey@o0.ingest.sentry.io/0"
 SENTRY_TRACES_SAMPLE_RATE=1
 ```
+
+For advanced Sentry configuration:
+https://github.com/jikan-me/jikan-rest/blob/v4/config/sentry.php
