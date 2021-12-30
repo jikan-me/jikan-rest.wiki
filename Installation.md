@@ -1,4 +1,4 @@
-
+ℹ _This configuration guide is for Jikan REST API v4 only._
 
 # 🐳 Docker Installation
 If you don't want to install it manually, you can use the [docker image](https://github.com/jikan-me/jikan-docker)
