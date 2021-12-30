@@ -1,3 +1,5 @@
+ℹ _This configuration guide is for Jikan REST API v4 only._
+
 # Environemnt Variables
 
 This is your `.env` file after [Installation](https://github.com/jikan-me/jikan-rest/wiki/Installation)
