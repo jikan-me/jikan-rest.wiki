@@ -75,6 +75,9 @@ Your very own Jikan REST API v4 is now good to go!
 - ℹ️ If you wish to configure it for Nginx or anything else, you'll have to port the rewrite rules located at `public/.htaccess`
 
 
+## Configuration
+https://github.com/jikan-me/jikan-rest/wiki/Configuration
+
 ***
 
 ## Troubleshooting
