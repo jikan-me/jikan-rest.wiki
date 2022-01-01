@@ -58,8 +58,8 @@ You can use Apache to host the Jikan REST API (it's what I use personally too)
     - `composer install` (If you have Composer installed [Globally](https://getcomposer.org/doc/00-intro.md#globally).
     - `php path/to/composer.phar install`
 5. Copy Environment variables
-   - `cp .env.dist .env` ([Read: Configuring your Jikan REST API v4 Instance](#))
-
+   - `cp .env.dist .env` ([Read: Configuring your Jikan REST API v4 Instance](#https://github.com/jikan-me/jikan-rest/wiki/Configuration))
+6. Run Database Migrations with `php artisan migrate`
 
 ## Ignition
 
