@@ -50,8 +50,7 @@ You can use Apache to host the Jikan REST API (it's what I use personally too)
 1. Clone the repo in `/var/www`
     - `git clone https://github.com/jikan-me/jikan-rest.git`
     - Jikan REST API v4 will now be in `/var/www/jikan-rest`
-    - Change Directory: `cd jikan-rest` 
-    - Switch to v4 branch `git checkout v4`
+    - Change Directory: `cd jikan-rest`
 2. If you haven't installed [Composer 2](https://getcomposer.org/download/) yet, now's the time
 3. Make sure you have appropriate write permissions for `/var/www/jikan-rest`
 4. Install Jikan REST API v4 dependencies
