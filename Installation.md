@@ -59,6 +59,9 @@ You can use Apache to host the Jikan REST API (it's what I use personally too)
 5. Copy Environment variables
    - `cp .env.dist .env` ([Read: Configuring your Jikan REST API v4 Instance](#https://github.com/jikan-me/jikan-rest/wiki/Configuration))
 6. Run Database Migrations with `php artisan migrate`
+7. Enable the scheduler by adding it to `corntab -e`
+   - `* * * * * cd /var/www/jikan-rest && php artisan schedule:run >> /dev/null 2>&1`
+   - You can modify the scheduler [here](https://github.com/jikan-me/jikan-rest/blob/488a7ce65a1e8f02ef8bfdc40149c39adb9f42a8/app/Console/Kernel.php#L46)
 
 ## Ignition
 
