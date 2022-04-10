@@ -98,7 +98,7 @@ bin/elasticsearch-plugin install ingest-attachment
 sudo systemctl restart elasticsearch.service
 ```
 
-## . Install Monstache
+## 2. Install Monstache
 
 [Monstache](https://github.com/rwynn/monstache) is "a go daemon that syncs MongoDB to Elasticsearch in realtime.". You can use whatever connector you like, this is the one I picked out to use for Jikan.
 
@@ -133,7 +133,7 @@ elasticsearch-password = "somepassword"
 
 For advanced configuration, [view Monstache docs](https://rwynn.github.io/monstache-site/config/).
 
-## Install Supervisor
+## 3. Install Supervisor
 
 Supervisord will manage Monstache to continuously run in the background as a service.
 
