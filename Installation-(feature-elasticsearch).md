@@ -1,3 +1,7 @@
+⚠ DO NOT use this guide. This is for the [feature/elasticsearch](https://github.com/jikan-me/jikan-rest/tree/feature/elasticsearch) branch only which is currently under development.
+
+***
+
 # 🐳 Docker Installation
 Not available.
 
