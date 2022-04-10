@@ -87,7 +87,7 @@ Your very own Jikan REST API v4 is now good to go!
 https://github.com/jikan-me/jikan-rest/wiki/Configuration
 
 ## Using Elasticsearch
-
+https://github.com/jikan-me/jikan-rest/wiki/Set-Up-Elasticsearch-with-MongoDB-(feature-elasticsearch)
 
 ***
 
