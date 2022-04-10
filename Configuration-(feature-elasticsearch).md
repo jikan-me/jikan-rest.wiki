@@ -1,3 +1,7 @@
+⚠ DO NOT use this guide. This is for the [feature/elasticsearch](https://github.com/jikan-me/jikan-rest/tree/feature/elasticsearch) branch only which is currently under development.
+
+***
+
 ℹ _This configuration guide is for Jikan REST API v4 only._
 
 # Environemnt Variables
