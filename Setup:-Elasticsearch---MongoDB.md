@@ -1,3 +1,8 @@
+⚠ DO NOT use this guide. This is for the [feature/elasticsearch](https://github.com/jikan-me/jikan-rest/tree/feature/elasticsearch) branch only which is currently under development.
+
+***
+
+
 # How To Set Up Elasticsearch with MongoDB For Jikan REST API
 
 This guide is specifically for whatever the hosted version of the Jikan REST API uses. 
