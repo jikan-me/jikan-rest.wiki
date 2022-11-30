@@ -22,10 +22,10 @@ If you don't want to install it manually, you can use the [docker image](https:/
 ## Prerequisites
 
 1. Install [Git](https://git-scm.com/) and build-essentials for compiling the PHP MongoDB Driver
-    - `sudo apt install git build-essential`
+    - `sudo apt install zip unzip git build-essential`
 2. Install [PHP 8.0](https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/)
 3. Install Required PHP 8.0 dependencies
-    - `sudo apt install php8.0-{xml,mbstring,common,curl,pear,dev}`
+    - `sudo apt install php8.0-{xml,mbstring,common,curl,pear,dev,zip}`
     - Note: `pear` will install [PECL](https://pecl.php.net/) for you
 4. Install PHP MongoDB Driver
     - `sudo pecl install mongodb`
