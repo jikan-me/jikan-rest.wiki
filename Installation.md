@@ -25,7 +25,7 @@ If you don't want to install it manually, you can use the [docker image](https:/
     - `sudo apt install git build-essential`
 2. Install [PHP 8.0](https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/)
 3. Install Required PHP 8.0 dependencies
-    - `sudo apt install php8.0-{xml,mbstring,common,curl,pear}`
+    - `sudo apt install php8.0-{xml,mbstring,common,curl,pear,dev}`
     - Note: `pear` will install [PECL](https://pecl.php.net/) for you
 4. Install PHP MongoDB Driver
     - `sudo pecl install mongodb`
